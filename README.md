@@ -1,4 +1,4 @@
 #Hello
-* My name is Witchayaporn Chinpong
-* 6910110384
+* My name is
+* 6910110
 * Department of Computer Engineering, **Faculty of Engineering**, Prince of Songkla University
