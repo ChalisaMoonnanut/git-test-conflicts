@@ -1,4 +1,4 @@
 #Hello
-* My name is Chalisa Moonnanut
-* 6910110516
+* My name is Napatsorn Sirirat
+* 6910110567
 * Department of Computer Engineering, **Faculty of Engineering**, Prince of Songkla University
